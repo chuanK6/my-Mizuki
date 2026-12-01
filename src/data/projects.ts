@@ -112,7 +112,7 @@ export const projectsData: Project[] = [
   },
   {
     "id": "moon-nav",
-    "title": "",
+    "title": "Moon-Nav",
     "description": "导航站",
     "category": "web",
     "status": "completed",
@@ -130,7 +130,7 @@ export const projectsData: Project[] = [
     "sourceCode": "https://github.com/chuanK6/Moon-Nav",
     "featured": false,
     "showImage": true,
-    "updated": "2026-12-01T13:22:20.178Z"
+    "updated": "2026-12-01T13:22:45.382Z"
   }
 ];
 
