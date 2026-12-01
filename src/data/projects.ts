@@ -87,6 +87,28 @@ export const projectsData: Project[] = [
     "featured": false,
     "showImage": true,
     "updated": "2026-10-05T12:25:59.500Z"
+  },
+  {
+    "id": "LL-Remote",
+    "title": "LL远程",
+    "description": "整合皎月连组网、Sunshine 被控端和 Moonlight 串流控制端。",
+    "category": "desktop",
+    "status": "completed",
+    "startDate": "2026-11-20",
+    "endDate": "2026-11-28",
+    "techStack": [
+      "rust",
+      "vue"
+    ],
+    "tags": [
+      "开源，软件"
+    ],
+    "image": "https://cdn.klt.ccwu.cc/boke/projects/2026/12/dbf384a0-8d59-40b1-998a-fd883f74ce8b.png",
+    "visitUrl": "",
+    "sourceCode": "https://github.com/chuanK6/LL-Remote",
+    "featured": false,
+    "showImage": true,
+    "updated": "2026-12-01T13:19:46.679Z"
   }
 ];
 
