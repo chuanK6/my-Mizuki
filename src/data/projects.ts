@@ -109,6 +109,28 @@ export const projectsData: Project[] = [
     "featured": false,
     "showImage": true,
     "updated": "2026-12-01T13:19:46.679Z"
+  },
+  {
+    "id": "moon-nav",
+    "title": "",
+    "description": "导航站",
+    "category": "web",
+    "status": "completed",
+    "startDate": "2026-10-08",
+    "endDate": "2026-10-09",
+    "techStack": [
+      "js",
+      "ts"
+    ],
+    "tags": [
+      "开源，导航"
+    ],
+    "image": "https://cdn.klt.ccwu.cc/boke/projects/2026/12/e8739350-1673-4e68-aa0c-2949e791c579.png",
+    "visitUrl": "https://dh.klt.ccwu.cc/",
+    "sourceCode": "https://github.com/chuanK6/Moon-Nav",
+    "featured": false,
+    "showImage": true,
+    "updated": "2026-12-01T13:22:20.178Z"
   }
 ];
 
